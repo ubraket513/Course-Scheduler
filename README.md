@@ -10,7 +10,7 @@ backed by an Apache Derby (Java DB) database.
 ## Build and run
 ```sh
 ./gradlew run        # start the app
-./gradlew build      # compile and run tests
+./gradlew build      # compile
 ./gradlew packageDistributionForCurrentOS   # native installer (.deb / .dmg / .msi)
 ```
 

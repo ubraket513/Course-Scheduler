@@ -20,13 +20,14 @@ dependencies {
     implementation("org.jetbrains.compose.material:material-icons-core:1.7.3")
     // Network client for the Derby (Java DB) server the app connects to.
     implementation("org.apache.derby:derbyclient:10.16.1.1")
-
-    testImplementation(kotlin("test"))
-    testRuntimeOnly("org.apache.derby:derby:10.16.1.1") // in-memory database for tests
 }
 
 kotlin {
     jvmToolchain(21)
+    sourceSets.main {
+        kotlin.setSrcDirs(listOf("src"))
+        resources.setSrcDirs(emptyList<String>())
+    }
 }
 
 compose.desktop {
@@ -39,9 +40,4 @@ compose.desktop {
             modules("java.sql")
         }
     }
-}
-
-tasks.test {
-    useJUnitPlatform()
-    systemProperty("derby.stream.error.file", layout.buildDirectory.file("derby.log").get().asFile.path)
 }

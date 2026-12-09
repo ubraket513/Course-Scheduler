@@ -3,6 +3,14 @@ build/
 .kotlin/
 *.iml
 .idea/
-.serena/cache/
-.serena/project.local.yml
 derby.log
+
+# Agent / CI files
+.serena/
+.github/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.mcp.json

@@ -4,8 +4,6 @@ build/
 *.iml
 .idea/
 derby.log
-
-# Agent / CI files
 .serena/
 .github/
 .claude/
